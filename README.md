@@ -21,7 +21,7 @@ This folder includes .github/workflows/build-apk.yml.
 5. When the build is green, open that run and download the **airtel-quick-balance-debug** artifact. Extract it to get **app-debug.apk**.
 6. Copy app-debug.apk to the phone and open it there to install.
 
-GitHub's runner installs the build tools; your computer does not need them.
+GitHub's runner provides the Android build tools; your computer does not need them.
 
 If you already have Android Studio, you can instead open this folder as a Gradle project and build the app debug variant.
 
