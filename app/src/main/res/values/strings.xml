@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_description">Reads the Airtel USSD menu and selects balance options only after you tap Check balance. Stops after 90 seconds. Balance stays on your phone.</string>
+</resources>
