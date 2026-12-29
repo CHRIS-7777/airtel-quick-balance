@@ -10,18 +10,11 @@ A small Android prototype for the Airtel India *123# flow you described. Tap **C
 
 The value updates when you tap **Check balance**. It is not a continuous background reading. Airtel's USSD response is the source of the number; phone data-usage statistics are not used.
 
-## Build an APK without installing an Android SDK on your computer
+## Get the test APK
 
-This folder includes .github/workflows/build-apk.yml.
+The public repository is [CHRIS-7777/airtel-quick-balance](https://github.com/CHRIS-7777/airtel-quick-balance). The [GitHub Actions build](https://github.com/CHRIS-7777/airtel-quick-balance/actions/runs/52500969861) completed successfully. Download the APK from the [test release](https://github.com/CHRIS-7777/airtel-quick-balance/releases/tag/v0.1-test) and open it on the phone to install.
 
-1. Download and extract AirtelQuickBalance.zip.
-2. Create a **private GitHub repository** in your browser.
-3. In the repository, choose **Add file → Upload files**. Open the extracted AirtelQuickBalance folder and drag its **contents** into the upload page, including the .github and app folders. The .github folder must be at the top level of the repository. Commit the upload to the default branch.
-4. Open **Actions → Build APK → Run workflow**. A push to a branch named main may also start the build automatically.
-5. When the build is green, open that run and download the **airtel-quick-balance-debug** artifact. Extract it to get **app-debug.apk**.
-6. Copy app-debug.apk to the phone and open it there to install.
-
-GitHub's runner provides the Android build tools; your computer does not need them.
+To rebuild it without an Android SDK on your computer, open **Actions → Build APK → Run workflow** in the repository. When the build is green, download the **airtel-quick-balance-debug** artifact. Extract it to get **app-debug.apk**. GitHub's runner provides the Android build tools.
 
 If you already have Android Studio, you can instead open this folder as a Gradle project and build the app debug variant.
 
@@ -37,6 +30,6 @@ The helper only acts during the 90 seconds following a tap on Check balance. The
 
 ## Limits
 
-The exact menu and dialer controls vary by carrier and phone software. This prototype has not been compiled or run on the Infinix Hot 10 because this workspace has no Android SDK or connected phone. A successful cloud build proves compilation; the on-phone test is still needed. This is a personal prototype, not a Google Play release package.
+The exact menu and dialer controls vary by carrier and phone software. This prototype compiled in GitHub Actions but has not been run on the Infinix Hot 10 because no phone is connected here. The on-phone test is still needed. This is a personal prototype, not a Google Play release package.
 
 Android references: [Accessibility service](https://developer.android.com/guide/topics/ui/accessibility/service), [text entry action](https://developer.android.com/reference/android/view/accessibility/AccessibilityNodeInfo#ACTION_SET_TEXT). Google Play has [additional requirements](https://support.google.com/googleplay/android-developer/answer/10964491) for apps that use Accessibility services.
